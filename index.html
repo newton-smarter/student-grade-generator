@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Grade Generator</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; max-width: 460px; }
+    input { width: 100px; margin-right: 8px; }
+    #result { margin-top: 12px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2>Student Grade Generator</h2>
+  <label for="marks">Enter marks (0–100):</label>
+  <input id="marks" type="number" min="0" max="100" placeholder="e.g. 76" />
+  <button id="gradeBtn">Get Grade</button>
+  <p id="result"></p>
+
+  <script src="gradeGenerator.js"></script>
+</body>
+</html>
